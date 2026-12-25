@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="FairPayout — Know what you're owed">
+<title>FairPayout — Know what you're owed</title>
+<g transform="translate(4,6) scale(1.06)"><path d="M32 3 55 11.5V30c0 15.8-9.7 26.7-23 31.5C18.7 56.7 9 45.8 9 30V11.5L32 3Z" fill="#0f1f38"/>
+<path d="M32 8 50 14.6V30c0 12.8-7.7 21.8-18 26C21.7 51.8 14 42.8 14 30V14.6L32 8Z" fill="#087f5b"/>
+<path d="m20.5 32.5 7.5 7.5L44 23.5" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="84" y="42" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="850" letter-spacing="-1.5"><tspan fill="#0f1f38">Fair</tspan><tspan fill="#087f5b">Payout</tspan></text>
+<text x="86" y="65" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.6" fill="#5a6b82">KNOW WHAT YOU'RE OWED</text>
+</svg>

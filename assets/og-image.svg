@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="FairPayout flight delay compensation checker">
+<rect width="1200" height="630" fill="#0f1f38"/>
+<circle cx="1050" cy="80" r="260" fill="#087f5b" opacity="0.28"/>
+<circle cx="1120" cy="560" r="190" fill="#f5b301" opacity="0.16"/>
+<g transform="translate(84,72) scale(1.55)"><path d="M32 3 55 11.5V30c0 15.8-9.7 26.7-23 31.5C18.7 56.7 9 45.8 9 30V11.5L32 3Z" fill="#0f1f38"/>
+<path d="M32 8 50 14.6V30c0 12.8-7.7 21.8-18 26C21.7 51.8 14 42.8 14 30V14.6L32 8Z" fill="#087f5b"/>
+<path d="m20.5 32.5 7.5 7.5L44 23.5" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="205" y="128" font-family="Inter, system-ui, Arial, sans-serif" font-size="58" font-weight="850" letter-spacing="-2"><tspan fill="#ffffff">Fair</tspan><tspan fill="#2fbf8f">Payout</tspan></text>
+<text x="208" y="163" font-family="Inter, system-ui, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="4" fill="#9fb2ca">KNOW WHAT YOU'RE OWED</text>
+<text x="88" y="330" font-family="Inter, system-ui, Arial, sans-serif" font-size="72" font-weight="850" letter-spacing="-2" fill="#ffffff">Delayed flight?</text>
+<text x="88" y="415" font-family="Inter, system-ui, Arial, sans-serif" font-size="72" font-weight="850" letter-spacing="-2" fill="#ffffff">You may be owed <tspan fill="#f5b301">£520</tspan></text>
+<text x="90" y="490" font-family="Inter, system-ui, Arial, sans-serif" font-size="30" fill="#cbd8ea">Free UK261 / EU261 compensation checker. Official rules, honest result.</text>
+<rect x="88" y="528" width="330" height="56" rx="28" fill="#087f5b"/>
+<text x="253" y="565" text-anchor="middle" font-family="Inter, system-ui, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Check in 30 seconds</text>
+</svg>

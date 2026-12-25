@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FairPayout shield logo">
+<title>FairPayout</title>
+<path d="M32 3 55 11.5V30c0 15.8-9.7 26.7-23 31.5C18.7 56.7 9 45.8 9 30V11.5L32 3Z" fill="#0f1f38"/>
+<path d="M32 8 50 14.6V30c0 12.8-7.7 21.8-18 26C21.7 51.8 14 42.8 14 30V14.6L32 8Z" fill="#087f5b"/>
+<path d="m20.5 32.5 7.5 7.5L44 23.5" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
