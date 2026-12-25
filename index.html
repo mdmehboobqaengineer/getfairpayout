@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flight Delay Compensation Checker UK261 & EU261 | FairPayout</title>
 <meta name="description" content="Free 30-second check: see if your delayed or cancelled flight may owe you £220, £350 or £520 under UK261, or €250, €400 or €600 under EU261. Claim yourself free or use a no-win-no-fee partner.">
-<link rel="canonical" href="https://YOUR-DOMAIN.example/">
+<link rel="canonical" href="https://getfairpayout.vercel.app/">
 <meta property="og:title" content="Was your flight delayed? You may be owed up to £520">
 <meta property="og:description" content="Free UK261/EU261 flight delay compensation checker. Independent guidance, official sources, no card needed.">
 <meta property="og:type" content="website">
@@ -115,7 +115,7 @@ footer h4{color:#fff;margin:0 0 11px}footer ul{list-style:none;padding:0;margin:
 <a class="btn primary" href="#letter" id="packetCta">Claim yourself<small>Free letter starter · keep 100%</small></a>
 <a class="btn secondary" href="#" id="partnerCta" rel="sponsored nofollow">Partner does it for me<small>No win, no fee · partner keeps a share</small></a>
 </div>
-<p class="micro">🔒 No payment details asked. If you use a partner link, we may earn commission at no extra cost to you. Partner link is not live in this preview.</p>
+<p class="micro">🔒 No payment details asked. If you use a partner link, we may earn commission at no extra cost to you. Partner link is not live yet.</p>
 </section>
 </div></div>
 
@@ -134,7 +134,7 @@ footer h4{color:#fff;margin:0 0 11px}footer ul{list-style:none;padding:0;margin:
 <tr><td>Up to 1,500 km</td><td class="money">£220</td><td class="money">€250</td><td>Arrival 3+ hours late</td></tr>
 <tr><td>1,500–3,500 km</td><td class="money">£350</td><td class="money">€400</td><td>Arrival 3+ hours late</td></tr>
 <tr><td>Over 3,500 km</td><td class="money">£520</td><td class="money">€600</td><td>£260 / €300 if 3–4 hours late</td></tr></table>
-<p class="source-note">Cancellation compensation also depends on notice time and replacement flight timing. Extraordinary circumstances outside the airline's control can remove fixed compensation, but care, rebooking and refund rights may still apply. Official source: <a href="https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations" rel="noopener">UK Civil Aviation Authority — cancellations</a>. EU amounts are in Regulation (EC) No 261/2004, Article 7. Rules checked for this preview on 26 Dec 2026; re-verify at launch.</p>
+<p class="source-note">Cancellation compensation also depends on notice time and replacement flight timing. Extraordinary circumstances outside the airline's control can remove fixed compensation, but care, rebooking and refund rights may still apply. Official source: <a href="https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations" rel="noopener">UK Civil Aviation Authority — cancellations</a>. EU amounts are in Regulation (EC) No 261/2004, Article 7. Rules last checked on 26 Dec 2026.</p>
 </div></section>
 
 <section class="block" id="options"><div class="wrap">
@@ -202,7 +202,7 @@ function render(){
  $('letterText').value='Dear '+airline+' Customer Relations,\n\nI am claiming fixed compensation under '+(rule==='UK'?'UK261':'EU261')+' for flight '+flight+' ('+route+'). My arrival was delayed by '+hours+' hours. Based on the flight distance, I claim '+symbols[rule]+amt+' per passenger for '+pax+' passenger(s), total '+symbols[rule]+total+'.\n\nPlease pay this amount or provide specific evidence that extraordinary circumstances applied to this flight. I have kept my booking confirmation and boarding pass.\n\nName: '+name+'\nBooking reference: [add reference]';
 }
 ['rule','issue','dist','cause','hours','pax','name','airline','flight','route'].forEach(id=>{$(id).addEventListener('input',render);$(id).addEventListener('change',render);});
-$('partnerCta').addEventListener('click',e=>{e.preventDefault();track('partner_click',{source:'flight_checker'});alert('Partner link is not live yet in this preview. The free claim-yourself route is ready below.');});
+$('partnerCta').addEventListener('click',e=>{e.preventDefault();track('partner_click',{source:'flight_checker'});alert('Partner link is not live yet. The free claim-yourself route is ready below.');});
 $('packetCta').addEventListener('click',()=>track('packet_click',{source:'flight_checker'}));
 render();
 </script>
