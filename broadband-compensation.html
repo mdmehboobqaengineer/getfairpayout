@@ -44,7 +44,7 @@
 <div class="card" id="checker"><div class="card-head"><div class="icon-badge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg></div><h2 style="font-size:28px;margin:0">Broadband compensation checker</h2></div>
 <p class="micro">Ofcom automatic compensation rates from 1 April 2026.</p>
 <label for="bType">What went wrong?</label><select id="bType"><option value="repair">Loss of service / delayed repair</option><option value="start">New service started late</option><option value="missed">Missed engineer appointment only</option></select>
-<label for="bDays">Days affected</label><input id="bDays" type="number" min="0" step="1" value="4">
+<label for="bDays">Payable days (repair: days beyond first two full working days)</label><input id="bDays" type="number" min="0" step="1" value="4">
 <label for="bMissed">Missed appointments</label><input id="bMissed" type="number" min="0" step="1" value="0">
 <div class="result" aria-live="polite"><div class="micro">Estimated automatic compensation</div><div class="amount" id="bAmount">£41.36</div><p id="bNote"></p></div>
 <p class="micro">For loss of service, report the fault first. Payment should arrive automatically as bill credit within 30 days.</p></div>

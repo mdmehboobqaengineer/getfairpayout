@@ -6,13 +6,14 @@ function setResult(id,amount,note){const a=$(id+'Amount'),n=$(id+'Note');if(a)a.
 function flightCalc(){
   if(!$('fRule'))return;
   const rule=$('fRule').value,event=$('fEvent').value,band=+$('fBand').value,cause=$('fCause').value;
-  const delay=parseFloat($('fDelay').value||0),pax=Math.max(1,parseInt($('fPax').value||1));
+  const delay=Math.max(0,parseFloat($('fDelay').value||0)),pax=Math.max(1,parseInt($('fPax').value||1));
+  const reroute=$('fReroute')?$('fReroute').value:'accepted';
   const notice=$('fNotice')?$('fNotice').value:'short';
   const cur=rule==='UK'?'£':'€';
   const table=rule==='UK'?[220,350,520]:[250,400,600];
   let per=table[band],msg='';
   if(cause==='extraordinary'&&event!=='denied'){
-    setResult('f','£0 fixed compensation','Extraordinary circumstances outside the airline’s control (for example severe weather or air-traffic restrictions) usually remove fixed compensation. You may still have rights to care, rebooking or a refund. Ask the airline for specific evidence for your flight.');
+    setResult('f',cur+'0 fixed compensation','Extraordinary circumstances outside the airline’s control (for example severe weather or air-traffic restrictions) usually remove fixed compensation. You may still have rights to care, rebooking or a refund. Ask the airline for specific evidence for your flight.');
     return;
   }
   if(event==='delay'){
@@ -21,20 +22,19 @@ function flightCalc(){
     msg=`Arrival ${delay} hours late, ${['up to 1,500 km','1,500–3,500 km','over 3,500 km'][band]}. ${band===2&&delay<4?'Long-haul 3–4 hour delay can be reduced by 50%. ':''}Claim from the operating airline first — it is free and you keep 100%.`;
   }else if(event==='cancel'){
     if(notice==='long'){setResult('f',cur+'0 fixed compensation','If the airline told you 14+ days before departure, fixed cancellation compensation normally does not apply. You should still be offered rebooking or a refund.');return;}
-    if(delay<2&&notice==='short'){/* reroute arrived under 2h late: may be reduced/none depending departure */}
-    if(band===2&&delay>=2&&delay<4)per=per/2;
-    if(band===1&&delay>=2&&delay<3)per=per/2;
-    if(band===0&&delay<2)per=per/2;
-    msg=`Cancellation with ${notice==='mid'?'7–14 days':'under 7 days'} notice. Exact entitlement also depends on how much earlier the replacement flight departed. If no suitable rebooking was offered, claim the full band and ask the airline to justify any reduction. Refund/rebooking rights apply either way.`;
+    const limit=[2,3,4][band];
+    if(reroute==='accepted'&&delay<=limit)per=per/2;
+    msg=`Cancellation with ${notice==='mid'?'7–14 days':'under 7 days'} notice. ${reroute==='accepted'?`Replacement flight arriving within ${limit} hours of the original can reduce compensation by 50%, and if it also departed close to the original time (${notice==='mid'?'no more than 2 hours earlier':'no more than 1 hour earlier'}), fixed compensation may not be due at all — check both times.`:'No suitable rebooking accepted: claim the full band.'} Refund/rebooking rights apply either way.`;
   }else{
     msg='Denied boarding against your will (for example overbooking) normally pays the full distance band, plus rebooking or refund and care. Volunteering your seat for a voucher is different — check what you signed.';
   }
+  if(cause==='unknown'&&event!=='denied')msg+=' Cause unknown: this estimate assumes the airline cannot prove extraordinary circumstances. If it proves severe weather/air-traffic causes, fixed compensation can fall to '+cur+'0 — ask for flight-specific evidence.';
   setResult('f',fmt(per*pax,cur),`${fmt(per,cur)} per passenger × ${pax} passenger${pax>1?'s':''}. ${msg}`);
 }
 /* Train checker */
 function trainCalc(){
   if(!$('tPrice'))return;
-  const price=parseFloat($('tPrice').value||0),mins=parseFloat($('tDelay').value||0),type=$('tType').value;
+  const price=Math.max(0,parseFloat($('tPrice').value||0)),mins=Math.max(0,parseFloat($('tDelay').value||0)),type=$('tType').value;
   let pct=0;
   if(type==='season'){setResult('t','Check operator','Season ticket compensation is worked out from the ticket’s daily value and your train company’s Passenger’s Charter. Use the operator’s Delay Repay form within 28 days.');return;}
   if(mins>=120)pct=type==='single'?100:100;
@@ -50,14 +50,14 @@ function bbCalc(){
   const type=$('bType').value,days=Math.max(0,parseFloat($('bDays').value||0)),missed=Math.max(0,parseInt($('bMissed').value||0));
   let total=missed*32.31,parts=[];
   if(missed)parts.push(`${missed} missed appointment${missed>1?'s':''} × £32.31`);
-  if(type==='repair'){total+=days*10.34;parts.push(`${days} day${days===1?'':'s'} delayed repair × £10.34`);}
+  if(type==='repair'){total+=days*10.34;parts.push(`${days} payable day${days===1?'':'s'} delayed repair × £10.34`);}
   if(type==='start'){total+=days*6.46;parts.push(`${days} day${days===1?'':'s'} late start × £6.46`);}
   setResult('b',fmt(Math.round(total*100)/100),`${parts.join(' + ')||'Add days or a missed appointment'}. Ofcom automatic compensation rates from 1 April 2026. It should be paid automatically as bill credit within 30 days — for loss of service, report the fault first; payment starts after two full working days.`);
 }
 /* US checker */
 function usCalc(){
   if(!$('uScenario'))return;
-  const s=$('uScenario').value,ticket=parseFloat($('uTicket').value||0),fees=parseFloat($('uFees').value||0);
+  const s=$('uScenario').value,ticket=Math.max(0,parseFloat($('uTicket').value||0)),fees=Math.max(0,parseFloat($('uFees').value||0));
   const map={
     cancel:['Full refund due','Airline cancelled and you did not accept rebooking or a voucher: refund of ticket + fees to original payment, automatically. Credit card: within 7 business days; other payment: 20 calendar days.'],
     change:['Full refund due','Significant change (domestic 3+ hours, international 6+ hours, different airport, more connections or downgrade) and you do not accept it: full refund to original payment.'],
@@ -73,7 +73,7 @@ function usCalc(){
 /* Australia checker */
 function auCalc(){
   if(!$('aScenario'))return;
-  const s=$('aScenario').value,exp=parseFloat($('aExpenses').value||0);
+  const s=$('aScenario').value,exp=Math.max(0,parseFloat($('aExpenses').value||0));
   const map={
     airline:['Refund or replacement likely','Australia has no fixed EU261-style payment. Under Australian Consumer Law guarantees, if the airline cancels or significantly delays and cannot supply the service within a reasonable time, you may choose a refund or replacement flight — a “non-refundable fare” label does not remove those rights.'],
     weather:['Depends on circumstances','Consumer guarantees may still apply for severe weather, but remedies depend on the disruption and how long the delay is. Ask for rebooking, care under the airline policy, or a refund if you no longer travel.'],
@@ -81,7 +81,7 @@ function auCalc(){
     change:['Check booking terms','If you chose to cancel or change, consumer guarantees do not apply. Your remedy depends on fare rules; ask about taxes/fees refund and credit expiry.']
   };
   const [title,note]=map[s];
-  setResult('a',exp?fmt(exp,'A$')+' expenses to claim':title,note+' Keep receipts for reasonable extra costs (meals, hotel, transport) and complain to the airline first, then the Airline Customer Advocate / ACCC guidance if unresolved.');
+  setResult('a',(exp&&(s==='airline'||s==='weather'))?fmt(exp,'A$')+' expenses to claim':title,note+' Keep receipts for reasonable extra costs (meals, hotel, transport) and complain to the airline first, then the Airline Customer Advocate / ACCC guidance if unresolved.');
 }
 /* Claim letter */
 function letterGen(){
@@ -90,7 +90,7 @@ function letterGen(){
   $('lOut').value=`Dear ${airline} Customer Relations,\n\nI am claiming flight compensation for flight ${flight} (${route}).\n\nMy arrival at the final destination was delayed by 3 hours or more / my flight was cancelled at short notice / I was denied boarding [delete as applicable]. Under UK261 / EU261 [delete as applicable], I believe compensation of ${amt} is due.\n\nPlease pay this amount, or provide specific evidence of any extraordinary circumstances affecting this flight. Please also confirm how you will reimburse reasonable care expenses evidenced by my receipts.\n\nBooking reference: [add reference]\nPassenger name(s): ${name}\n\nThank you,\n${name}`;
 }
 document.addEventListener('DOMContentLoaded',()=>{
-  ['fRule','fEvent','fBand','fCause','fDelay','fPax','fNotice'].forEach(id=>{const e=$(id);if(e){e.addEventListener('input',flightCalc);e.addEventListener('change',flightCalc);}});
+  ['fRule','fEvent','fBand','fCause','fDelay','fPax','fNotice','fReroute'].forEach(id=>{const e=$(id);if(e){e.addEventListener('input',flightCalc);e.addEventListener('change',flightCalc);}});
   ['tPrice','tDelay','tType'].forEach(id=>{const e=$(id);if(e)e.addEventListener('input',trainCalc);});
   ['bType','bDays','bMissed'].forEach(id=>{const e=$(id);if(e){e.addEventListener('input',bbCalc);e.addEventListener('change',bbCalc);}});
   ['uScenario','uTicket','uFees'].forEach(id=>{const e=$(id);if(e){e.addEventListener('input',usCalc);e.addEventListener('change',usCalc);}});

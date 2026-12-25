@@ -62,11 +62,15 @@
 <div><label for="fEvent">What happened?</label><select id="fEvent"><option value="delay">Delayed arrival</option><option value="cancel">Flight cancelled</option><option value="denied">Denied boarding</option></select></div>
 <div><label for="fBand">Flight distance</label><select id="fBand"><option value="0">Up to 1,500 km</option><option value="1">1,500–3,500 km</option><option value="2" selected>Over 3,500 km</option></select></div>
 <div><label for="fCause">Cause</label><select id="fCause"><option value="airline">Airline problem (crew, technical, overbooking)</option><option value="extraordinary">Weather / air-traffic / airport closure</option><option value="unknown">Not sure / airline won't say</option></select></div>
-<div><label for="fDelay">Arrival delay (hours)</label><input id="fDelay" type="number" min="0" step="0.5" value="4"></div>
+<div><label for="fDelay">Arrival delay vs original (hours)</label><input id="fDelay" type="number" min="0" step="0.5" value="4"></div>
 <div><label for="fPax">Passengers</label><input id="fPax" type="number" min="1" step="1" value="2"></div>
 </div>
-<label for="fNotice">If cancelled, how much notice did the airline give?</label>
-<select id="fNotice"><option value="short">Under 7 days</option><option value="mid">7–14 days</option><option value="long">14+ days</option></select>
+<div class="grid2">
+<div><label for="fNotice">If cancelled, notice given?</label>
+<select id="fNotice"><option value="short">Under 7 days</option><option value="mid">7–14 days</option><option value="long">14+ days</option></select></div>
+<div><label for="fReroute">If cancelled, replacement flight?</label>
+<select id="fReroute"><option value="accepted">Accepted a replacement flight</option><option value="none">None offered / took refund</option></select></div>
+</div>
 <div class="result" aria-live="polite"><div class="micro">Estimated compensation</div><div class="amount" id="fAmount">£1,040</div><p id="fNote"></p>
 <div class="btn-row"><a class="btn primary" href="/guides/claim-letter">Claim yourself free</a><a class="btn gold" href="/airlines">Find your airline guide</a><button class="btn ghost" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('fAmount').textContent+' — '+document.getElementById('fNote').textContent);this.textContent='Copied ✓'">Copy result</button></div></div>
 <p class="micro">No payment details asked. Guidance only, not legal advice. Partner link is not live yet.</p>
