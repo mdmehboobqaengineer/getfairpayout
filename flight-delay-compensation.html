@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Delay Compensation Checker — UK261 &amp; EU261 Amounts | FairPayout</title>
+<meta name="description" content="Check UK261/EU261 flight delay, cancellation and denied boarding compensation: £220/£350/£520 or €250/€400/€600 per passenger. Free claim letter and airline guides.">
+<link rel="canonical" href="https://getfairpayout.vercel.app/flight-delay-compensation">
+<meta property="og:title" content="Flight Delay Compensation Checker — UK261 &amp; EU261 Amounts | FairPayout">
+<meta property="og:description" content="Check UK261/EU261 flight delay, cancellation and denied boarding compensation: £220/£350/£520 or €250/€400/€600 per passenger. Free claim letter and airline guides.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getfairpayout.vercel.app/flight-delay-compensation">
+<meta property="og:image" content="https://getfairpayout.vercel.app/assets/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long do I have to claim flight compensation?", "acceptedAnswer": {"@type": "Answer", "text": "Deadlines depend on the country and route. UK claims are commonly brought within 6 years in England and Wales, while EU countries vary (for example 2\u20135 years). Claim as soon as possible while evidence is fresh, and check the deadline for your exact route."}}, {"@type": "Question", "name": "Does every passenger get compensation?", "acceptedAnswer": {"@type": "Answer", "text": "Each passenger with a paid seat can qualify separately, including children, subject to the exact rules and flight facts. Enter the passenger count in the checker."}}, {"@type": "Question", "name": "What counts as arrival time?", "acceptedAnswer": {"@type": "Answer", "text": "Arrival delay is measured when the aircraft doors open at the final destination, not when it lands or when your first connecting flight arrives."}}, {"@type": "Question", "name": "Can I claim for a connecting flight?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the whole journey was on one booking and you arrived at the final destination 3+ hours late. Distance is measured to the final destination."}}]}</script>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Independent guidance · Official sources · Last checked 26 Dec 2026</span><span>Not affiliated with any airline, regulator or government</span></div></div>
+<header><div class="wrap header-in">
+<a class="logo" href="/" aria-label="FairPayout home"><img src="/assets/logo.svg" alt="FairPayout — Know what you're owed" width="207" height="46"></a>
+<nav>
+<a href="/flight-delay-compensation">Flights</a>
+<a href="/train-delay-repay">Trains</a>
+<a href="/broadband-compensation">Broadband</a>
+<a href="/us-flight-refund">US refunds</a>
+<a href="/guides">Guides</a>
+<a class="nav-cta" href="/flight-delay-compensation#checker">Check what I'm owed</a>
+</nav>
+</div></header>
+
+<main><div class="wrap"><p class="crumbs"><a href="/">Home</a> › Flight delay compensation</p></div>
+<section class="hero" style="padding-top:26px"><div class="wrap hero-grid">
+<div><span class="eyebrow">UK261 &amp; EU261</span>
+<h1>Flight delay compensation checker</h1>
+<p class="lede">Delayed 3+ hours, cancelled at short notice, or denied boarding? Fixed compensation is £220–£520 under UK261 and €250–€600 under EU261 per passenger — regardless of ticket price.</p>
+<div class="trust-list">
+<div class="trust"><span class="tick">✓</span><div><strong>Free route first</strong><br><span class="micro">Claim from the operating airline and keep 100%.</span></div></div>
+<div class="trust"><span class="tick">✓</span><div><strong>Honest causes</strong><br><span class="micro">Weather/air-traffic cases shown as £0 fixed compensation, with other rights explained.</span></div></div>
+</div>
+<p class="micro">Which rule applies? UK261 covers flights departing the UK and UK/EU airlines arriving in the UK. EU261 covers flights departing the EU/EEA and EU airlines arriving there. See <a href="/guides/uk261-vs-eu261">UK261 vs EU261</a>.</p>
+</div>
+
+<div class="card" id="checker">
+<h2 style="font-size:28px">Flight compensation checker</h2>
+<p class="micro">5 questions. Instant estimate per passenger. Runs in your browser — no card, no account.</p>
+<div class="grid2">
+<div><label for="fRule">Flight rule</label><select id="fRule"><option value="UK">UK261 (UK flights)</option><option value="EU">EU261 (EU/EEA flights)</option></select></div>
+<div><label for="fEvent">What happened?</label><select id="fEvent"><option value="delay">Delayed arrival</option><option value="cancel">Flight cancelled</option><option value="denied">Denied boarding</option></select></div>
+<div><label for="fBand">Flight distance</label><select id="fBand"><option value="0">Up to 1,500 km</option><option value="1">1,500–3,500 km</option><option value="2" selected>Over 3,500 km</option></select></div>
+<div><label for="fCause">Cause</label><select id="fCause"><option value="airline">Airline problem (crew, technical, overbooking)</option><option value="extraordinary">Weather / air-traffic / airport closure</option><option value="unknown">Not sure / airline won't say</option></select></div>
+<div><label for="fDelay">Arrival delay (hours)</label><input id="fDelay" type="number" min="0" step="0.5" value="4"></div>
+<div><label for="fPax">Passengers</label><input id="fPax" type="number" min="1" step="1" value="2"></div>
+</div>
+<label for="fNotice">If cancelled, how much notice did the airline give?</label>
+<select id="fNotice"><option value="short">Under 7 days</option><option value="mid">7–14 days</option><option value="long">14+ days</option></select>
+<div class="result" aria-live="polite"><div class="micro">Estimated compensation</div><div class="amount" id="fAmount">£1,040</div><p id="fNote"></p>
+<div class="btn-row"><a class="btn primary" href="/guides/claim-letter">Claim yourself free</a><a class="btn ghost" href="/airlines">Find your airline guide</a></div></div>
+<p class="micro">🔒 No payment details asked. Guidance only, not legal advice. Partner link is not live yet.</p>
+</div>
+
+</div></section>
+<section><div class="wrap prose">
+<h2>When compensation is due</h2>
+<ul>
+<li><strong>Delay:</strong> arrival at final destination 3+ hours late, cause within airline control.</li>
+<li><strong>Cancellation:</strong> notice under 14 days and replacement flight timing outside the allowed windows.</li>
+<li><strong>Denied boarding:</strong> you were bumped against your will, usually overbooking.</li>
+</ul>
+<h2>Care, rebooking and refunds are separate</h2>
+<p>Even when fixed compensation is not due, long delays can trigger meals, hotel and transport care, plus a choice of rebooking or refund if the flight is cancelled or delayed 5+ hours and you no longer travel. Keep receipts and claim reasonable expenses.</p>
+<div class="source"><strong>Official sources (last checked 26 Dec 2026):</strong> <a href="https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations" rel="noopener">UK CAA — flight cancellations</a>; Regulation (EC) No 261/2004 Article 7 for EU amounts. Guidance only, not legal advice.</div>
+<h2>Next steps</h2>
+<div class="steps">
+<div class="step"><b class="num">1</b><div><strong>Save evidence</strong><br>Booking confirmation, boarding pass, delay/cancellation messages, receipts.</div></div>
+<div class="step"><b class="num">2</b><div><strong>Claim from the operating airline</strong><br>Use the <a href="/airlines">airline guide</a> and <a href="/guides/claim-letter">free claim letter</a>. The airline that flew the plane pays, not always the ticket seller.</div></div>
+<div class="step"><b class="num">3</b><div><strong>If refused</strong><br>Ask for specific extraordinary-circumstances evidence, then escalate to the airline's ADR scheme or regulator. See <a href="/guides/extraordinary-circumstances">what counts as extraordinary</a>.</div></div>
+</div>
+<h2>FAQ</h2><details><summary>How long do I have to claim flight compensation?</summary><p>Deadlines depend on the country and route. UK claims are commonly brought within 6 years in England and Wales, while EU countries vary (for example 2–5 years). Claim as soon as possible while evidence is fresh, and check the deadline for your exact route.</p></details><details><summary>Does every passenger get compensation?</summary><p>Each passenger with a paid seat can qualify separately, including children, subject to the exact rules and flight facts. Enter the passenger count in the checker.</p></details><details><summary>What counts as arrival time?</summary><p>Arrival delay is measured when the aircraft doors open at the final destination, not when it lands or when your first connecting flight arrives.</p></details><details><summary>Can I claim for a connecting flight?</summary><p>Yes, if the whole journey was on one booking and you arrived at the final destination 3+ hours late. Distance is measured to the final destination.</p></details>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><h2>Two honest claim options</h2><p>We show the free route first. You decide if convenience is worth a partner's share.</p></div>
+<div class="grid2">
+<div class="compare featured"><span class="badge">Keep 100%</span><h3>Claim yourself — free</h3>
+<p><strong>Best if:</strong> you can send one claim and wait for the company reply.</p>
+<ul><li>Free direct claim with the airline/company</li><li>Use our <a href="/guides/claim-letter">claim letter template</a></li><li>Optional claim packet later: evidence checklist, deadlines, escalation steps</li><li>No outcome guaranteed</li></ul>
+<a class="btn primary" href="/guides/claim-letter">Get the free letter</a></div>
+<div class="compare"><span class="badge">No win, no fee</span><h3>Partner does it for you</h3>
+<p><strong>Best if:</strong> you do not want to chase the company or handle a refusal.</p>
+<ul><li>Partner submits and chases the claim</li><li>Partner keeps part of any payout — exact fee shown before you sign up</li><li>We may earn commission from the partner at no extra cost to you</li><li>Partner link is not live yet; we will only list partners after checking fees and terms</li></ul>
+<a class="btn ghost" href="/affiliate-disclosure">How we make money</a></div>
+</div></div></section>
+
+</main>
+
+<footer><div class="wrap">
+<div class="footer-grid">
+<div><a class="logo" href="/" aria-label="FairPayout home"><img src="/assets/logo-dark.svg" alt="FairPayout — Know what you're owed" width="207" height="46"></a>
+<p>Independent tools that turn confusing compensation rules into a clear amount and next step.</p></div>
+<div><h4>Checkers</h4><ul>
+<li><a href="/flight-delay-compensation">Flight delay compensation</a></li>
+<li><a href="/train-delay-repay">Train Delay Repay</a></li>
+<li><a href="/broadband-compensation">Broadband compensation</a></li>
+<li><a href="/us-flight-refund">US flight refunds</a></li>
+<li><a href="/australia-flight-rights">Australia flight rights</a></li>
+</ul></div>
+<div><h4>Guides</h4><ul>
+<li><a href="/guides">All guides</a></li>
+<li><a href="/guides/uk261-vs-eu261">UK261 vs EU261</a></li>
+<li><a href="/guides/extraordinary-circumstances">Extraordinary circumstances</a></li>
+<li><a href="/guides/claim-letter">Claim letter template</a></li>
+<li><a href="/airlines">Airline claim guides</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="/about">About us</a></li>
+<li><a href="/contact">Contact</a></li>
+<li><a href="/editorial-policy">Editorial policy</a></li>
+<li><a href="/privacy">Privacy policy</a></li>
+<li><a href="/affiliate-disclosure">Affiliate disclosure</a></li>
+</ul></div>
+</div>
+<div class="legal">© 2026 FairPayout. General guidance only, not legal advice. We do not handle claims and cannot guarantee compensation. Not affiliated with any airline, airport, train company, broadband provider, regulator or government. Rules last checked 26 Dec 2026; always confirm the current rule and deadline for your exact case. Partner links, when live, are disclosed before you click and may earn us commission at no extra cost to you.</div>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

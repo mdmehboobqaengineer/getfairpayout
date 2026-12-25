@@ -4,13 +4,12 @@
 
 FairPayout is an independent compensation checker website. It starts with UK261/EU261 flight delay compensation, then expands to train delays, broadband outages and bill errors for visitors in the UK, EU, US and Australia.
 
-## Current version
-- Professional static homepage with flight compensation checker
-- Claim letter starter
-- Compensation amounts, claim options, FAQ
-- About, Contact, Editorial Policy, Privacy and Affiliate Disclosure pages
-- SEO metadata, FAQ schema, robots.txt and sitemap.xml
-- Placeholders ready for Google Analytics 4, Google Search Console verification and AdSense (after approval)
+## Current version (v2, live at https://getfairpayout.vercel.app)
+- 29 pages: homepage, 5 checkers (flight UK261/EU261, train Delay Repay, broadband Ofcom, US DOT refunds, Australia rights), 10 airline guides + index, 5 guides + claim letter generator, About/Contact/Editorial/Privacy/Affiliate pages
+- Trust Shield logo (SVG light/dark/icon), favicon, social share image
+- Shared CSS/JS in `assets/`, FAQ schema, canonical/OG tags, robots.txt and sitemap.xml
+- Rules last checked 26 Dec 2026 against CAA, Ofcom, National Rail, US DOT and ACCC sources
+- Next after build: Google Analytics 4 + Google Search Console, then partner research; AdSense later after traffic
 
 ## Deploy plan
 1. Push this repository to GitHub (`fairpayout`).

@@ -1,9 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://getfairpayout.vercel.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://getfairpayout.vercel.app/about</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://getfairpayout.vercel.app/contact</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://getfairpayout.vercel.app/editorial-policy</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://getfairpayout.vercel.app/privacy</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://getfairpayout.vercel.app/affiliate-disclosure</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/flight-delay-compensation</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/train-delay-repay</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/broadband-compensation</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/us-flight-refund</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/australia-flight-rights</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/ryanair</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/easyjet</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/british-airways</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/tui</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/jet2</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/wizz-air</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/lufthansa</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/air-france</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/klm</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/airlines/virgin-atlantic</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/guides</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/guides/uk261-vs-eu261</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/guides/extraordinary-circumstances</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/guides/flight-cancelled</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/guides/denied-boarding</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/guides/claim-deadlines</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/guides/claim-letter</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/about</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/contact</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/editorial-policy</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/privacy</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://getfairpayout.vercel.app/affiliate-disclosure</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
 </urlset>
