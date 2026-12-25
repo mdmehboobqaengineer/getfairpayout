@@ -56,7 +56,7 @@
 <label for="fNotice">If cancelled, how much notice did the airline give?</label>
 <select id="fNotice"><option value="short">Under 7 days</option><option value="mid">7–14 days</option><option value="long">14+ days</option></select>
 <div class="result" aria-live="polite"><div class="micro">Estimated compensation</div><div class="amount" id="fAmount">£1,040</div><p id="fNote"></p>
-<div class="btn-row"><a class="btn primary" href="/guides/claim-letter">Claim yourself free</a><a class="btn ghost" href="/airlines">Find your airline guide</a></div></div>
+<div class="btn-row"><a class="btn primary" href="/guides/claim-letter">✉ Claim yourself free</a><a class="btn gold" href="/airlines">Find your airline guide</a><button class="btn ghost" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('fAmount').textContent+' — '+document.getElementById('fNote').textContent);this.textContent='Copied ✓'">Copy result</button></div></div>
 <p class="micro">🔒 No payment details asked. Guidance only, not legal advice. Partner link is not live yet.</p>
 </div>
 

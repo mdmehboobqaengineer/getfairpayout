@@ -36,6 +36,7 @@
 <span class="eyebrow">● Flight, train &amp; broadband compensation</span>
 <h1>Delayed flight? You may be owed <span class="hl">up to £520.</span></h1>
 <p class="lede">Check in 30 seconds, see the exact compensation band, then choose: claim yourself for free and keep 100%, or let a no-win-no-fee partner chase the airline.</p>
+<div class="btn-row" style="margin:0 0 8px"><a class="btn primary" href="#checker">Check my flight →</a><a class="btn ghost" href="/train-delay-repay">Train checker</a><a class="btn ghost" href="/broadband-compensation">Broadband checker</a></div>
 <div class="trust-list">
 <div class="trust"><span class="tick">✓</span><div><strong>Official rules</strong><br><span class="micro">UK261, EU261, Ofcom, National Rail and DOT sources, with last-checked dates.</span></div></div>
 <div class="trust"><span class="tick">✓</span><div><strong>Honest result</strong><br><span class="micro">If compensation is unlikely, we say so — and show what rights remain.</span></div></div>
@@ -59,7 +60,7 @@
 <label for="fNotice">If cancelled, how much notice did the airline give?</label>
 <select id="fNotice"><option value="short">Under 7 days</option><option value="mid">7–14 days</option><option value="long">14+ days</option></select>
 <div class="result" aria-live="polite"><div class="micro">Estimated compensation</div><div class="amount" id="fAmount">£1,040</div><p id="fNote"></p>
-<div class="btn-row"><a class="btn primary" href="/guides/claim-letter">Claim yourself free</a><a class="btn ghost" href="/airlines">Find your airline guide</a></div></div>
+<div class="btn-row"><a class="btn primary" href="/guides/claim-letter">✉ Claim yourself free</a><a class="btn gold" href="/airlines">Find your airline guide</a><button class="btn ghost" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('fAmount').textContent+' — '+document.getElementById('fNote').textContent);this.textContent='Copied ✓'">Copy result</button></div></div>
 <p class="micro">🔒 No payment details asked. Guidance only, not legal advice. Partner link is not live yet.</p>
 </div>
 
