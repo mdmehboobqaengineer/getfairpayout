@@ -13,6 +13,8 @@
 <meta property="og:image" content="https://getfairpayout.vercel.app/assets/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f1f38">
+<link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/assets/site.css">
 
 </head>
@@ -49,10 +51,16 @@
 <div><label for="lAirline">Airline</label><input id="lAirline" placeholder="e.g. Ryanair"></div>
 <div><label for="lAmount">Amount claimed</label><input id="lAmount" placeholder="e.g. £520 per passenger"></div>
 </div>
+<div class="grid2">
+<div><label for="lEvent">What happened?</label><select id="lEvent"><option value="delay">Arrival delayed 3+ hours</option><option value="cancel">Flight cancelled at short notice</option><option value="denied">Denied boarding</option></select></div>
+<div><label for="lRule">Rule</label><select id="lRule"><option value="UK261">UK261</option><option value="EU261">EU261</option></select></div>
+</div>
 <label for="lFlight">Flight number and date</label><input id="lFlight" placeholder="e.g. FR1234 on 12 June 2026">
+<label for="lRef">Booking reference</label><input id="lRef" placeholder="e.g. ABC123">
 <label for="lRoute">Route</label><input id="lRoute" placeholder="e.g. London Stansted to Malaga">
 <label for="lOut">Copy this letter</label><textarea id="lOut" readonly></textarea>
 <div class="btn-row"><button class="btn primary" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('lOut').value);this.textContent='Copied ✓'">Copy letter</button>
+<button class="btn gold" type="button" onclick="var b=new Blob([document.getElementById('lOut').value],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='fairpayout-claim-letter.txt';a.click()">Download letter</button>
 <a class="btn ghost" href="/airlines">Find airline guide</a></div>
 </div>
 </div></section>

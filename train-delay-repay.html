@@ -13,6 +13,8 @@
 <meta property="og:image" content="https://getfairpayout.vercel.app/assets/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f1f38">
+<link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long do I have to claim Delay Repay?", "acceptedAnswer": {"@type": "Answer", "text": "Normally within 28 days of the journey, unless the train company extends the deadline. Claim as soon as you can and keep your ticket."}}, {"@type": "Question", "name": "Can I claim if the delay was not the train company's fault?", "acceptedAnswer": {"@type": "Answer", "text": "Delay Repay is generally paid regardless of cause on participating services. The amount depends on delay length and ticket type."}}, {"@type": "Question", "name": "What if I missed a connection?", "acceptedAnswer": {"@type": "Answer", "text": "Claim for the total delay arriving at your final destination, from the company whose train caused the missed connection."}}]}</script>
 </head>
@@ -46,6 +48,7 @@
 <label for="tType">Ticket type</label><select id="tType"><option value="single">Single</option><option value="return" selected>Return (one direction delayed)</option><option value="season">Season ticket</option></select>
 <label for="tPrice">Ticket price (£)</label><input id="tPrice" type="number" min="0" step="0.01" value="48">
 <label for="tDelay">Delay arriving at destination (minutes)</label><input id="tDelay" type="number" min="0" step="1" value="45">
+<label for="tScheme">Your train company's scheme starts at</label><select id="tScheme"><option value="15" selected>15 minutes (most operators)</option><option value="30">30 minutes (some operators)</option></select>
 <div class="result" aria-live="polite"><div class="micro">Estimated Delay Repay</div><div class="amount" id="tAmount">£12</div><p id="tNote"></p></div>
 <p class="micro">Claim from the train company that delayed you, normally within 28 days. Keep your ticket/photo of it.</p></div>
 

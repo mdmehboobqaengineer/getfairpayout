@@ -13,6 +13,8 @@
 <meta property="og:image" content="https://getfairpayout.vercel.app/assets/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f1f38">
+<link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can the airline give me a voucher instead of cash?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you accept it. If your flight is cancelled or significantly changed and you do not accept rebooking or a voucher, the refund must go to your original payment method."}}, {"@type": "Question", "name": "How fast must the refund arrive?", "acceptedAnswer": {"@type": "Answer", "text": "Within 7 business days for credit card payments and 20 calendar days for other payment methods, once the refund is due."}}, {"@type": "Question", "name": "Does the US pay fixed delay compensation like Europe?", "acceptedAnswer": {"@type": "Answer", "text": "No. The US system is refund-based, plus airline customer-service commitments for controllable delays. Routes departing the UK/EU may qualify under UK261/EU261 instead."}}]}</script>
 </head>
@@ -52,6 +54,7 @@
 <option value="denied">Denied boarding (bumped)</option></select>
 <label for="uTicket">Ticket price ($)</label><input id="uTicket" type="number" min="0" step="0.01" value="320">
 <label for="uFees">Taxes/fees/extras paid ($)</label><input id="uFees" type="number" min="0" step="0.01" value="45">
+<label for="uDelay">If denied boarding: arrival delay on replacement</label><select id="uDelay"><option value="0">Under 1 hour / not denied boarding</option><option value="1" selected>1–2 hours late</option><option value="2">Over 2 hours late</option></select>
 <div class="result" aria-live="polite"><div class="micro">Your likely right</div><div class="amount" id="uAmount" style="font-size:34px">$365</div><p id="uNote"></p></div>
 <p class="micro">Do not accept a voucher or rebooking if you want a cash refund instead.</p></div>
 

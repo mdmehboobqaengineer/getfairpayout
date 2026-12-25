@@ -1,0 +1,15 @@
+{
+  "name": "FairPayout \u2014 Know what you're owed",
+  "short_name": "FairPayout",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f1f38",
+  "icons": [
+    {
+      "src": "/assets/logo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
